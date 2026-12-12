@@ -2,7 +2,7 @@
 <html lang="en" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <meta name="description" content="Sethman — High-performance Web3 & DeFi Developer specializing in decentralized systems, liquidity aggregation, and privacy layers.">
     <meta name="theme-color" content="#F5F5F7">
     
@@ -297,6 +297,35 @@
             filter: blur(10px);
             z-index: -1;
         }
+
+        /* Responsive optimization 2026-12-12 */
+        html,body{overflow-x:clip;max-width:100%}
+        img,video,svg,canvas{max-width:100%;height:auto}
+        section[id]{scroll-margin-top:96px}
+        h1{font-size:clamp(2.25rem,11vw,4.5rem)!important;overflow-wrap:break-word}
+        h2{overflow-wrap:break-word}
+        a,button{min-height:44px}
+        .nav-water{display:inline-flex;align-items:center}
+        @media (max-width:640px){
+          section{padding-top:4rem!important;padding-bottom:4rem!important}
+          .glass.rounded-3xl,.greeter-card{padding:1.25rem!important}
+          .p-8{padding:1.25rem!important}
+          .text-lg{font-size:1rem}
+          #contact .text-lg{font-size:1.125rem}
+        }
+        @media (max-width:400px){
+          .greeter-card .flex{gap:.75rem}
+          .avatar-wrap,.avatar{width:72px;height:72px}
+          .hair{width:54px;height:32px;left:9px}
+          .eye.left{left:28px}.eye.right{left:42px}.eye{top:34px}
+          .smile{left:32px;top:46px}
+          .logo-text{font-size:1.5rem!important}
+        }
+        @media (min-width:1536px){.max-w-7xl{max-width:88rem}}
+        @media (prefers-reduced-motion:reduce){
+          *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+          .reveal{opacity:1;transform:none}
+        }
     </style>
 </head>
 <body class="bg-bg text-textDark font-sans antialiased selection:bg-accent selection:text-white overflow-x-hidden">
@@ -394,7 +423,7 @@
                     High-performance systems architect specializing in <strong class="text-textDark">DeFi liquidity aggregation</strong>, privacy layers, and mission-critical blockchain infrastructure.
                 </p>
 
-                <div class="flex flex-wrap gap-4 pt-4">
+                <div class="flex flex-col sm:flex-row flex-wrap gap-4 pt-4">
                     <a href="#projects" class="water-btn group relative px-8 py-4 bg-accent text-white rounded-full font-bold flex items-center gap-2 z-10">
                         <span class="relative z-10 flex items-center gap-2">
                             View Projects <i class="ph ph-arrow-right"></i>
@@ -464,16 +493,16 @@
                 <p class="text-textMed leading-relaxed mb-8">
                     From building sub-50ms liquidity aggregation engines to researching epistemological frameworks for on-chain truth, my work sits at the intersection of <em>technology, privacy, and economic incentives</em>.
                 </p>
-                <div class="flex flex-wrap gap-4">
-                    <div class="text-center px-6 py-4 rounded-2xl bg-white border border-white shadow-sm water-btn cursor-default">
+                <div class="grid grid-cols-3 gap-2 sm:flex sm:flex-wrap sm:gap-4">
+                    <div class="text-center px-2 sm:px-6 py-4 rounded-2xl bg-white border border-white shadow-sm water-btn cursor-default">
                         <div class="text-3xl font-bold text-textDark">3+</div>
                         <div class="text-xs text-textMed uppercase tracking-wider mt-1">Years DeFi</div>
                     </div>
-                    <div class="text-center px-6 py-4 rounded-2xl bg-white border border-white shadow-sm water-btn cursor-default">
+                    <div class="text-center px-2 sm:px-6 py-4 rounded-2xl bg-white border border-white shadow-sm water-btn cursor-default">
                         <div class="text-3xl font-bold text-textDark">5+</div>
                         <div class="text-xs text-textMed uppercase tracking-wider mt-1">Projects Shipped</div>
                     </div>
-                    <div class="text-center px-6 py-4 rounded-2xl bg-white border border-white shadow-sm water-btn cursor-default">
+                    <div class="text-center px-2 sm:px-6 py-4 rounded-2xl bg-white border border-white shadow-sm water-btn cursor-default">
                         <div class="text-3xl font-bold text-textDark">0</div>
                         <div class="text-xs text-textMed uppercase tracking-wider mt-1">Downtime</div>
                     </div>
@@ -507,7 +536,7 @@
             </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             <div class="glass p-6 rounded-2xl hover:bg-white transition-all duration-300 group reveal spotlight-card border border-white shadow-sm hover:shadow-lg hover:-translate-y-1 water-btn bg-white">
                 <div class="flex justify-between items-start mb-4">
                     <div class="p-3 rounded-xl bg-gray-100 text-textDark group-hover:scale-110 transition-transform">
@@ -617,14 +646,14 @@
                         <p class="text-textMed mb-6 line-clamp-2">AI agent scouting long-tail Solana tokens — risk scores, red flags, whale and buy alerts across web and Telegram.</p>
                         <div class="flex flex-wrap gap-2 mb-6">
                             <span class="px-3 py-1 rounded-lg bg-gray-100 text-textDark text-xs border border-gray-200">TypeScript</span>
-                            <span class="px-3 py-1 rounded-lg bg-gray-100 text-textDark text-xs border border-gray-200">TypeScript</span>
+                            <span class="px-3 py-1 rounded-lg bg-gray-100 text-textDark text-xs border border-gray-200">Telegram</span>
                             <span class="px-3 py-1 rounded-lg bg-gray-100 text-textDark text-xs border border-gray-200">Solana</span>
                         </div>
                         <div class="flex gap-4">
-                            <a href="https://tailscout-tau.vercel.app" class="water-btn inline-flex items-center gap-2 px-4 py-2 bg-accent text-white text-sm font-bold rounded-full z-10">
+                            <a href="https://tailscout-tau.vercel.app" class="water-btn inline-flex items-center gap-2 px-4 py-3 bg-accent text-white text-sm font-bold rounded-full z-10">
                                 View Live <i class="ph ph-arrow-up-right"></i>
                             </a>
-                            <a href="https://github.com/CrypJoHub/tailscout" class="text-sm font-bold text-textMed hover:text-textDark flex items-center gap-2 transition-colors px-4 py-2 rounded-full hover:bg-gray-100">
+                            <a href="https://github.com/CrypJoHub/tailscout" class="text-sm font-bold text-textMed hover:text-textDark flex items-center gap-2 transition-colors px-4 py-3 rounded-full hover:bg-gray-100">
                                 <i class="ph ph-github-logo"></i> Code
                             </a>
                         </div>
@@ -652,10 +681,10 @@
                             <span class="px-3 py-1 rounded-lg bg-gray-100 text-textDark text-xs border border-gray-200">Arc Network</span>
                         </div>
                         <div class="flex gap-4">
-                            <a href="https://v0-arc-silver.vercel.app" class="water-btn inline-flex items-center gap-2 px-4 py-2 bg-accent text-white text-sm font-bold rounded-full z-10">
+                            <a href="https://v0-arc-silver.vercel.app" class="water-btn inline-flex items-center gap-2 px-4 py-3 bg-accent text-white text-sm font-bold rounded-full z-10">
                                 View Live <i class="ph ph-arrow-up-right"></i>
                             </a>
-                            <a href="https://github.com/CrypJoHub/Arc-silver-integration" class="text-sm font-bold text-textMed hover:text-textDark flex items-center gap-2 transition-colors px-4 py-2 rounded-full hover:bg-gray-100">
+                            <a href="https://github.com/CrypJoHub/Arc-silver-integration" class="text-sm font-bold text-textMed hover:text-textDark flex items-center gap-2 transition-colors px-4 py-3 rounded-full hover:bg-gray-100">
                                 <i class="ph ph-github-logo"></i> Code
                             </a>
                         </div>
@@ -688,13 +717,13 @@
                     </a>
                 </div>
 
-                <div class="grid md:grid-cols-3 gap-6 text-left">
+                <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6 text-left">
                     <div class="p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:border-gray-200 transition-all duration-300 spotlight-card water-btn">
                         <div class="w-10 h-10 rounded-full bg-gray-100 text-textDark flex items-center justify-center mb-4">
                             <i class="ph ph-envelope-simple text-xl"></i>
                         </div>
                         <div class="text-sm text-textMed mb-1">Email</div>
-                        <div class="text-textDark font-medium">sethman.mon@gmail.com</div>
+                        <div class="text-textDark font-medium break-all">sethman.mon@gmail.com</div>
                     </div>
                     <div class="p-6 rounded-2xl bg-gray-50 border border-gray-100 hover:border-gray-200 transition-all duration-300 spotlight-card water-btn">
                         <div class="w-10 h-10 rounded-full bg-gray-100 text-textDark flex items-center justify-center mb-4">
@@ -737,16 +766,16 @@
                     © 2026 Sethman. All rights reserved. Built with precision.
                 </div>
                 <div class="flex gap-4">
-                    <a href="https://x.com/gregory_festus" class="water-btn w-10 h-10 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
+                    <a href="https://x.com/gregory_festus" class="water-btn w-11 h-11 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
                         <i class="ph ph-twitter-logo text-lg"></i>
                     </a>
-                    <a href="https://github.com/crypjohub" class="water-btn w-10 h-10 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
+                    <a href="https://github.com/crypjohub" class="water-btn w-11 h-11 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
                         <i class="ph ph-github-logo text-lg"></i>
                     </a>
-                    <a href="https://www.linkedin.com/" class="water-btn w-10 h-10 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
+                    <a href="https://www.linkedin.com/" class="water-btn w-11 h-11 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
                         <i class="ph ph-linkedin-logo text-lg"></i>
                     </a>
-                    <a href="https://discord.gg/crypjo" class="water-btn w-10 h-10 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
+                    <a href="https://discord.gg/crypjo" class="water-btn w-11 h-11 rounded-full flex items-center justify-center text-textMed hover:text-textDark transition-colors bg-gray-50">
                         <i class="ph ph-discord-logo text-lg"></i>
                     </a>
                 </div>
